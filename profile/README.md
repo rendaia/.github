@@ -1,8 +1,10 @@
-# RendaIA
+# Norte Nítido
 
-Data tools for AI builders, published on [Apify](https://apify.com/rendaia/pdf-markdown-tables-rag-extractor?utm_source=github-org&utm_medium=profile).
+![Norte Nítido](https://rendaia.github.io/identidade/norte-nitido-social.png)
 
-### PDF to Markdown, Tables & RAG Chunks Extractor
+Tools for document workflows and small businesses. Our PDF extractor runs on [Apify](https://apify.com/rendaia/pdf-markdown-tables-rag-extractor?utm_source=github-org&utm_medium=profile).
+
+### EvidentPage PDF
 
 Public PDF URLs in, then Markdown, tables as JSON and chunks tagged with their source page out. Runs through the Apify API, MCP and n8n.
 
@@ -10,7 +12,7 @@ Public PDF URLs in, then Markdown, tables as JSON and chunks tagged with their s
 - [Integration examples](https://github.com/rendaia/pdf-rag-extractor-examples): Python, JavaScript, MCP and n8n, with real outputs.
 - [Guides](https://rendaia.github.io): RAG with page citations, PDF tools for AI assistants, Brazilian official gazettes.
 
-### Massa de Valor — Precificação para confeitaria
+### Forno em Conta — Precificação para confeitaria
 
 Calcule o custo do lote, considere a taxa sobre a venda e envie uma proposta com sinal e saldo. O exemplo gratuito mostra toda a conta de uma encomenda de 40 doces.
 
